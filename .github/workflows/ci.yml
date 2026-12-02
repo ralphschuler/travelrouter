@@ -89,7 +89,7 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - uses: actions/dependency-review-action@907a6e9569212033966bc0b69d32473b046dd66b
+      - uses: actions/dependency-review-action@789feb0d345fabae66e2f42aa6c3e49ff814c35a
         with:
           fail-on-severity: high
 
